@@ -1,0 +1,4 @@
+interface:
+  display_name: "TROU 独立诊断与创作"
+  short_description: "通过问答诊断任务，并使用自身框架直接交付方案或完整口播稿"
+  default_prompt: "使用 $trou 诊断我的任务，并调用 TROU 自身框架直接完成最终成品。"
